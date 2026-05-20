@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #f4f5f7;
+}
+
+/* ================= NAVBAR ================= */
+
+.custom-navbar {
+  height: 70px;
+
+  position: fixed;
+
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+
+  z-index: 1000;
+
+  padding: 0 20px;
+}
+
+/* ================= DASHBOARD LAYOUT ================= */
+
+.dashboard-layout {
+  display: flex;
+}
+
+/* ================= SIDEBAR ================= */
+
+/* Sidebar background */
+.sidebar {
+  position: fixed;
+  left: 0;
+  height: calc(100vh - 70px);
+  border-right: 1px solid #ddd;
+}
+
+/* Sidebar menu text */
+.sidebar .nav-link {
+  color: white !important;
+}
+
+/* Sidebar icons */
+.sidebar .nav-icon {
+  color: white !important;
+  fill: white !important;
+}
+
+/* Hover effect */
+.sidebar .nav-link:hover {
+  background-color: #1e293b !important;
+  color: white !important;
+}
+
+/* Active menu */
+.sidebar .nav-link.active {
+  background-color: #2563eb !important;
+  color: white !important;
+}
+
+/* ================= MAIN CONTENT ================= */
+
+.main-content {
+
+  /* margin-top: 70px; */
+
+  margin-left: 10px;
+
+  width: calc(100% - 70px);
+
+  min-height: calc(100vh - 70px);
+
+  padding: 25px;
+
+  transition: all 0.3s ease;
+}
+
+.form-control::placeholder {
+  color: #cbd5e1 !important;
+  opacity: 1;
+}
